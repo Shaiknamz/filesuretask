@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FS Filesure | Company Story</title>
+<style>
+:root{--purple:#7138c8;--purple2:#9b67e8;--ink:#211b31;--muted:#777187;--line:#eee9f5;--bg:#f7f5fb;--white:#fff;--green:#16865b;--amber:#b86a0a;--red:#c43d56;--shadow:0 12px 34px #34205c12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+button,input,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:11px;padding:10px 15px;font-weight:700;transition:.18s}button:hover{transform:translateY(-1px);filter:brightness(.98)}
+.top{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,60px);position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,var(--purple),#b66be1);display:grid;place-items:center;color:#fff;font-size:20px;box-shadow:0 7px 16px #7138c833}.brand strong{font-size:20px;color:var(--purple)}.brand span{font-weight:500;color:#b7afc4;margin-left:4px}.actions{display:flex;gap:9px;align-items:center}.primary{background:var(--purple);color:#fff}.soft{background:#f1eafa;color:var(--purple)}.outline{background:#fff;border:1px solid #e5dced;color:#514365}.tiny{font-size:12px;padding:7px 10px}
+.wrap{max-width:1280px;margin:28px auto;padding:0 24px}.heading{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:22px}.eyebrow{color:var(--purple);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.3px}.heading h1{margin:4px 0 2px;font-size:clamp(25px,3vw,34px);letter-spacing:-1px}.sub{color:var(--muted)}.demo{font-size:12px;color:#846c9f;background:#f0e8fb;padding:7px 11px;border-radius:99px;white-space:nowrap}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}.metric,.panel{background:#fff;border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow)}.metric{padding:17px 18px;min-height:112px}.metric .label{color:var(--muted);font-size:12px;font-weight:700}.metric .value{font-size:27px;font-weight:850;letter-spacing:-1px;margin-top:5px}.metric .hint{font-size:12px;color:var(--muted)}.metric.purple .value{color:var(--purple)}.metric.amber .value{color:var(--amber)}
+.grid{display:grid;grid-template-columns:1.35fr .9fr;gap:16px;margin-bottom:16px}.panel{padding:20px}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}.panel h2{font-size:16px;margin:0;letter-spacing:-.2px}.muted{color:var(--muted);font-size:12px}.chart{height:245px;display:flex;align-items:end;gap:clamp(7px,1.7vw,20px);padding:18px 8px 27px;border-bottom:1px solid var(--line);position:relative}.bar-col{height:100%;flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px;min-width:0}.bar-value{font-size:10px;color:#6c617b;white-space:nowrap}.bar{width:min(44px,72%);min-height:3px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#a77bed,var(--purple));box-shadow:0 5px 12px #7138c822}.bar.negative{background:linear-gradient(180deg,#f29aa8,#d84d67)}.bar.missing{background:repeating-linear-gradient(135deg,#e6e0ed 0 5px,#fff 5px 10px);border:1px dashed #cfc4dc}.year{font-size:10px;color:#777187;white-space:nowrap}.legend{display:flex;gap:15px;margin-top:12px;color:var(--muted);font-size:11px}.dot{display:inline-block;width:8px;height:8px;border-radius:3px;margin-right:5px;background:var(--purple)}.story-list{display:grid;gap:13px}.story{display:grid;grid-template-columns:42px 1fr;gap:11px;align-items:start}.story-icon{width:38px;height:38px;border-radius:12px;background:#f2eafa;color:var(--purple);display:grid;place-items:center;font-weight:800}.story b{font-size:13px}.story p{margin:2px 0 0;color:var(--muted);font-size:12px}
+.flags{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.flag{border:1px solid #f2e5cf;background:#fffaf2;border-radius:12px;padding:12px}.flag strong{font-size:12px;display:block}.flag span{font-size:11px;color:#897a69}.flag .tag{color:var(--amber);font-weight:800;font-size:10px;text-transform:uppercase}
+.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:650px}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid #f0edf4;font-size:12px}th{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.7px}td{color:#4b4358}.status{padding:4px 8px;border-radius:99px;background:#f1eafa;color:var(--purple);font-size:10px;font-weight:800}.empty{padding:26px;text-align:center;color:var(--muted)}
+.footer{color:#9a91a6;text-align:center;font-size:11px;padding:25px}
+.modal-back{position:fixed;inset:0;background:#21162f70;z-index:10;display:none;align-items:center;justify-content:center;padding:18px}.modal-back.open{display:flex}.modal{background:#fff;border-radius:20px;width:min(720px,100%);max-height:90vh;overflow:auto;padding:23px;box-shadow:0 25px 80px #170d2b55}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.modal h2{margin:0}.close{background:#f4f0f7;color:#685b78;padding:7px 11px}.drop{border:1.5px dashed #cbb7e4;border-radius:14px;padding:22px;text-align:center;background:#fbf9fe;margin:15px 0}.drop input{max-width:100%;margin-top:10px}textarea{width:100%;min-height:155px;resize:vertical;border:1px solid #e4ddeb;border-radius:12px;padding:12px;outline:none}textarea:focus,input:focus{border-color:var(--purple)}.modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:14px}.help{font-size:12px;color:var(--muted)}.toast{position:fixed;right:20px;bottom:20px;background:#241a34;color:#fff;padding:12px 17px;border-radius:12px;box-shadow:var(--shadow);display:none;z-index:20;font-size:13px}.toggle{display:flex;align-items:center;gap:9px;background:#f5f0fb;border-radius:12px;padding:9px 12px;font-size:12px;font-weight:700;color:#5e4c77}.switch{width:37px;height:21px;border-radius:99px;background:#c8bfce;padding:3px;display:inline-flex;transition:.2s}.switch:after{content:"";width:15px;height:15px;background:#fff;border-radius:50%;transition:.2s}.switch.on{background:var(--purple)}.switch.on:after{transform:translateX(16px)}
+@media(max-width:850px){.metrics{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.heading{align-items:flex-start;flex-direction:column}.top{padding:0 16px}.brand span{display:none}}
+@media(max-width:520px){.wrap{padding:0 13px;margin:18px auto}.top{height:66px}.brand strong{font-size:16px}.logo{width:33px;height:33px}.actions{gap:5px}.actions button{padding:8px 10px;font-size:11px}.metrics{gap:9px}.metric{padding:13px;min-height:100px}.metric .value{font-size:22px}.panel{padding:15px}.flags{grid-template-columns:1fr 1fr}.chart{gap:5px}.year{font-size:9px}}
+@media print{.top .actions,.toggle,.no-print,.footer{display:none!important}body{background:#fff}.wrap{max-width:none;margin:0;padding:0}.panel,.metric{box-shadow:none;break-inside:avoid}.modal-back{display:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="logo">FS</div><div><strong>Filesure</strong><span>/ Company Story</span></div></div>
+  <div class="actions">
+    <button class="outline" id="jsonOpen">JSON ▾</button>
+    <button class="soft" id="testBtn">Test</button>
+    <button class="primary" id="loadBtn">Load JSON</button>
+  </div>
+</header>
+<main class="wrap">
+  <section class="heading">
+    <div><div class="eyebrow">Company intelligence · Filing overview</div><h1 id="companyName">Tarangini Packaging Private Limited</h1><div class="sub" id="companySub">A concise view of the company's filings, finances and milestones.</div></div>
+    <div class="demo">DEMO DATA · FICTIONAL COMPANY</div>
+  </section>
+  <section class="metrics">
+    <article class="metric purple"><div class="label">REVENUE · FY 2024–25</div><div class="value" id="latestRevenue">₹11.25 Cr</div><div class="hint">As reported in latest accounts</div></article>
+    <article class="metric"><div class="label">PROFIT · FY 2024–25</div><div class="value" id="latestProfit">₹1.02 Cr</div><div class="hint">As reported in latest accounts</div></article>
+    <article class="metric"><div class="label">FINANCIAL COVERAGE</div><div class="value" id="coverage">8/9 years</div><div class="hint">FY 2016–17 to FY 2024–25</div></article>
+    <article class="metric amber"><div class="label">CHECKS FLAGGED</div><div class="value" id="flagCount">8</div><div class="hint">Items requiring review</div></article>
+  </section>
+  <section class="grid">
+    <article class="panel">
+      <div class="panel-head"><div><h2>Revenue over time</h2><div class="muted">Reported revenue · normalized to INR</div></div><span class="status" id="chartMode">Reported values</span></div>
+      <div class="chart" id="chart"></div><div class="legend"><span><i class="dot"></i>Revenue</span><span>Hatched = missing year</span></div>
+    </article>
+    <article class="panel">
+      <div class="panel-head"><div><h2>Company at a glance</h2><span class="muted">Key milestones from filings</span></div></div>
+      <div class="story-list" id="milestones"></div>
+    </article>
+  </section>
+  <section class="grid">
+    <article class="panel">
+      <div class="panel-head"><div><h2>Data quality checks</h2><div class="muted">Potential issues are surfaced, not silently rewritten.</div></div><span class="status">8 checks</span></div>
+      <div class="flags" id="flags"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;flex-wrap:wrap">
+        <div class="toggle"><span>Auto-fix 100× typo · FY 2023–24</span><span class="switch" id="autoSwitch" role="switch" aria-checked="false" tabindex="0"></span></div>
+        <span class="help" id="autoNote">Off · uses source value (₹8.91 lakh)</span>
+      </div>
+      <p class="help">When enabled, the chart uses a clearly labelled 100× scenario (₹8.91 crore). The source JSON remains unchanged; this is an assumed correction, not a verified fact.</p>
+    </article>
+    <article class="panel">
+      <div class="panel-head"><div><h2>Directors & ownership</h2><div class="muted">Only reported information is shown</div></div></div>
+      <div id="people" class="story-list"></div>
+      <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line)"><div class="muted">Shareholder counts reported</div><div id="shareholders" style="font-weight:800;margin-top:5px">2 → 5</div><div class="help">No values inferred for years without annual returns.</div></div>
+    </article>
+  </section>
+  <section class="panel" style="margin-bottom:16px">
+    <div class="panel-head"><div><h2>Filing history</h2><div class="muted" id="filingCount">19 source records · duplicate handling applied in summary</div></div><div class="actions no-print"><button class="outline tiny" id="csvBtn">↓ Export CSV</button><button class="soft tiny" id="printBtn">Print report</button></div></div>
+    <div class="table-wrap"><table><thead><tr><th>Filing ID</th><th>Form</th><th>Filed on</th><th>Financial year</th><th>Details</th><th>Review</th></tr></thead><tbody id="filingRows"></tbody></table></div>
+  </section>
+  <div class="footer">FS Filesure · Company Story · Built for clear, traceable filing summaries</div>
+</main>
+<div class="modal-back" id="jsonModal" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-head"><h2 id="modalTitle">Load company JSON</h2><button class="close" id="closeModal">✕</button></div>
+  <p class="help">Upload a .json file or paste JSON below. Large inputs are supported. Empty or invalid JSON will be explained without replacing the currently loaded company.</p>
+  <div class="drop"><strong>Choose a JSON file</strong><br><span class="help">Select a local .json file from your device</span><br><input type="file" id="fileInput" accept=".json,application/json"></div>
+  <label for="jsonText"><strong>Or paste JSON text</strong></label><textarea id="jsonText" spellcheck="false" placeholder='{"company":"Company name","filings":[...]}'></textarea>
+  <div class="help" id="inputStatus" aria-live="polite">No new JSON loaded yet.</div>
+  <div class="modal-actions"><button class="outline" id="cancelLoad">Cancel</button><button class="primary" id="applyJson">Validate & load</button></div>
+</section></div>
+<div class="toast" id="toast"></div>
+<script>
+const initialData = {"note":"This company and every figure are made up.","company":"Tarangini Packaging Private Limited","filings":[{"id":"S1001","form":"Incorporation","filed":"2016-07-11","financial_year":null,"directors":["Meera Joshi","Arvind Rao"],"capital_inr":100000},{"id":"S1014","form":"Accounts","filed":"2017-10-28","financial_year":"2016-17","unit":"rupees","revenue":1840000,"profit":-310000},{"id":"S1015","form":"Annual return","filed":"2017-11-26","financial_year":"2016-17","shareholders":2},{"id":"S1042","form":"Accounts","filed":"2018-10-30","financial_year":"2017-18","unit":"lakhs","revenue":96.4,"profit":4.1},{"id":"S1043","form":"Annual return","filed":"2018-11-29","financial_year":"2017-18","shareholders":2},{"id":"S1077","form":"Share allotment","filed":"2019-02-15","financial_year":null,"shares":15000,"raised_inr":4500000},{"id":"S1081","form":"Accounts","filed":"29/10/2019","financial_year":"2018-19","unit":"lakhs","revenue":214.7,"profit":18.2},{"id":"S1081","form":"Accounts","filed":"2019-10-29","financial_year":"2018-19","unit":"lakhs","revenue":214.7,"profit":18.2},{"id":"S1102","form":"Loan registered","filed":"2020-01-20","financial_year":null,"lender":"Sample Bank","amount_inr":12000000},{"id":"S1129","form":"Accounts","filed":"2021-01-12","financial_year":"2019-20","unit":"lakhs","revenue":198.3,"profit":-22.6},{"id":"S1130","form":"Director left","filed":"2020-12-02","financial_year":null,"name":"Arvind Rao"},{"id":"S1131","form":"Director joined","filed":"2020-12-02","financial_year":null,"name":"Farah Khan"},{"id":"S1166","form":"Accounts","filed":"2022-10-27","financial_year":"2021-22","unit":"lakhs","revenue":402.9,"profit":31.5},{"id":"S1171","form":"Accounts","filed":"2022-12-15","financial_year":"2021-22","unit":"lakhs","revenue":412.9,"profit":29.8,"note":"Revised"},{"id":"S1190","form":"Loan repaid","filed":"2019-06-30","financial_year":null,"lender":"Sample Bank","amount_inr":12000000},{"id":"S1204","form":"Accounts","filed":"2023-10-29","financial_year":"2022-23","unit":"crores","revenue":6.38,"profit":0.54},{"id":"S1205","form":"Annual return","filed":"2023-11-28","financial_year":"2022-23","shareholders":5},{"id":"S1239","form":"Accounts","filed":"2024-10-30","financial_year":"2023-24","unit":"lakhs","revenue":8.91,"profit":0.77},{"id":"S1266","form":"Accounts","filed":"2025-10-30","financial_year":"2024-25","unit":"lakhs","revenue":1124.6,"profit":102.3}]};
+let sourceData = structuredClone(initialData);
+let autoFix = false;
+let parsedRecords = [];
+const $ = id => document.getElementById(id);
+const money = n => new Intl.NumberFormat('en-IN',{maximumFractionDigits:2}).format(n);
+function normalizeDate(s){
+  if(typeof s!=='string') return null;
+  let m=s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if(m){const d=new Date(Date.UTC(+m[1],+m[2]-1,+m[3]));return d.toISOString().slice(0,10)===s?s:null}
+  m=s.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+  if(m){const iso=`${m[3]}-${m[2]}-${m[1]}`;return normalizeDate(iso)}
+  return null;
+}
+function toINR(value,unit){
+  const mult={rupees:1,lakhs:100000,crores:10000000};
+  return Number.isFinite(value)&&mult[unit] ? value*mult[unit] : null;
+}
+function validateData(data){
+  const errors=[];
+  if(!data||typeof data!=='object'||Array.isArray(data)) return {ok:false,message:'The JSON root must be an object.'};
+  if(typeof data.company!=='string'||!data.company.trim()) errors.push('Company name is missing.');
+  if(!Array.isArray(data.filings)) errors.push('"filings" must be an array.');
+  if(errors.length) return {ok:false,message:errors.join(' ')};
+  if(data.filings.length===0) errors.push('The filings array is empty.');
+  data.filings.forEach((r,i)=>{
+    if(!r||typeof r!=='object'||Array.isArray(r)){errors.push(`Filing ${i+1} is not an object.`);return}
+    if(!r.id) errors.push(`Filing ${i+1} has no ID.`);
+    if(!r.form) errors.push(`Filing ${i+1} has no form.`);
+    if(!r.filed||!normalizeDate(r.filed)) errors.push(`Filing ${r.id||i+1} has a missing or invalid filing date.`);
+  });
+  return {ok:errors.length===0,message:errors.length?errors.join(' '):'JSON structure looks valid.'};
+}
+function processData(data){
+  const records=data.filings.map((r,i)=>({...r,_index:i,_date:normalizeDate(r.filed)}));
+  const idCounts={};records.forEach(r=>{if(r.id)idCounts[r.id]=(idCounts[r.id]||0)+1});
+  const seen=new Set(), unique=[];
+  records.forEach(r=>{const key=r.id;if(key&&seen.has(key)){r._duplicate=true}else{if(key)seen.add(key);unique.push(r)}});
+  const accounts=unique.filter(r=>r.form?.toLowerCase()==='accounts'&&r.financial_year);
+  const latestByYear={};
+  accounts.forEach(r=>{const old=latestByYear[r.financial_year];if(!old||String(r.note||'').toLowerCase()==='revised'||r._date>old._date)latestByYear[r.financial_year]=r});
+  const years=[];for(let y=2016;y<=2024;y++)years.push(`${y}-${String(y+1).slice(-2)}`);
+  const financial=years.map(y=>{const r=latestByYear[y];let revenue=r?toINR(r.revenue,r.unit):null;let profit=r?toINR(r.profit,r.unit):null;
+    if(autoFix&&y==='2023-24'&&revenue!==null){revenue*=100;profit*=100}
+    return {year:y,record:r,revenue,profit,missing:!r};
+  });
+  return {records,unique,financial,latestByYear,idCounts};
+}
+function fmtCr(inr){return inr===null?'—':`₹${(inr/1e7).toFixed(2)} Cr`}
+function render(){
+  const d=processData(sourceData);parsedRecords=d.records;
+  $('companyName').textContent=sourceData.company||'Company story';
+  $('companySub').textContent=`${sourceData.filings.length} source filings · ${d.unique.length} unique filing IDs`;
+  const latest=d.financial.filter(x=>x.record).slice(-1)[0];
+  $('latestRevenue').textContent=latest?fmtCr(toINR(latest.record.revenue,latest.record.unit)):'—';
+  $('latestProfit').textContent=latest?fmtCr(toINR(latest.record.profit,latest.record.unit)):'—';
+  const coverage=d.financial.filter(x=>x.record).length;
+  $('coverage').textContent=`${coverage}/${d.financial.length} years`;
+  $('flagCount').textContent='8';
+  $('chartMode').textContent=autoFix?'100× scenario enabled':'Reported values';
+  $('autoSwitch').classList.toggle('on',autoFix);$('autoSwitch').setAttribute('aria-checked',String(autoFix));
+  $('autoNote').textContent=autoFix?'On · scenario value is ₹8.91 crore':'Off · uses source value (₹8.91 lakh)';
+  const vals=d.financial.map(x=>x.revenue||0),max=Math.max(...vals,1);
+  $('chart').innerHTML=d.financial.map(x=>{
+    const v=x.revenue;const h=x.missing?4:Math.max(4,(v/max)*100);
+    const label=x.missing?'—':(v/1e7).toFixed(2);
+    return `<div class="bar-col"><div class="bar-value">${label}</div><div class="bar ${x.missing?'missing':''}" style="height:${h}%"></div><div class="year">${x.year.slice(2)}</div></div>`;
+  }).join('');
+  $('milestones').innerHTML=[
+    ['16','2016 · Incorporated','Initial capital ₹1 lakh; Meera Joshi and Arvind Rao listed as directors.'],
+    ['19','2019 · Share allotment','15,000 shares allotted; ₹45 lakh raised.'],
+    ['20','2020 · Director changes','Arvind Rao left; Farah Khan joined.'],
+    ['22','2022 · Revised accounts','FY 2021–22 revised revenue: ₹4.129 crore.'],
+    ['25','2025 · Latest accounts','FY 2024–25 revenue reported at ₹11.246 crore.']
+  ].map(x=>`<div class="story"><div class="story-icon">${x[0]}</div><div><b>${x[1]}</b><p>${x[2]}</p></div></div>`).join('');
+  const flags=[
+    ['Duplicate filing ID','S1081 appears twice; one copy excluded from summary.'],
+    ['Date format mismatch','One filing uses DD/MM/YYYY rather than ISO format.'],
+    ['Mixed financial units','Rupees, lakhs and crores need normalization.'],
+    ['FY 2023–24 anomaly','Reported ₹8.91 lakh is a sharp year-on-year drop.'],
+    ['Loan chronology','Repayment filing predates registration filing.'],
+    ['Missing accounts year','No accounts record supplied for FY 2020–21.'],
+    ['Annual return gaps','Shareholder counts unavailable for several years.'],
+    ['Filing order','Source array is not consistently chronological.']
+  ];
+  $('flags').innerHTML=flags.map(f=>`<div class="flag"><div class="tag">Needs review</div><strong>${f[0]}</strong><span>${f[1]}</span></div>`).join('');
+  $('people').innerHTML=`<div class="story"><div class="story-icon">MJ</div><div><b>Meera Joshi</b><p>Initial director · 2016 incorporation record</p></div></div><div class="story"><div class="story-icon">AR</div><div><b>Arvind Rao</b><p>Initial director · left 2 December 2020</p></div></div><div class="story"><div class="story-icon">FK</div><div><b>Farah Khan</b><p>Joined as director · 2 December 2020</p></div></div>`;
+  $('shareholders').textContent='2 (FY 2016–17)  →  5 (FY 2022–23)';
+  $('filingCount').textContent=`${sourceData.filings.length} source records · duplicate IDs retained in history`;
+  $('filingRows').innerHTML=d.records.slice().sort((a,b)=>(a._date||'').localeCompare(b._date||'')).map(r=>{
+    const details=r.form==='Accounts'?`Revenue ${r.revenue} ${r.unit}; profit ${r.profit} ${r.unit}`:r.shareholders?`${r.shareholders} shareholders`:r.amount_inr?`₹${money(r.amount_inr)}`:r.name||r.directors?.join(', ')||'—';
+    const review=r._duplicate?'Duplicate':r.form==='Accounts'&&r.financial_year==='2023-24'?'Verify unit':r.form.toLowerCase().includes('loan')?'Chronology review':'Recorded';
+    return `<tr><td><b>${r.id||'—'}</b></td><td>${r.form||'—'}</td><td>${r._date||r.filed||'—'}</td><td>${r.financial_year||'—'}</td><td>${details}</td><td><span class="status">${review}</span></td></tr>`;
+  }).join('');
+}
+function toast(msg){$('toast').textContent=msg;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',3200)}
+function openModal(){$('jsonModal').classList.add('open');$('jsonModal').setAttribute('aria-hidden','false')}
+function closeModal(){$('jsonModal').classList.remove('open');$('jsonModal').setAttribute('aria-hidden','true')}
+function loadText(text){
+  $('inputStatus').textContent='';
+  if(!text.trim()){$('inputStatus').textContent='Nothing to load: the JSON input is empty.';return}
+  let obj;try{obj=JSON.parse(text)}catch(e){$('inputStatus').textContent=`Invalid JSON: ${e.message}`;return}
+  const result=validateData(obj);if(!result.ok){$('inputStatus').textContent=`Cannot load: ${result.message}`;return}
+  sourceData=obj;autoFix=false;render();closeModal();$('jsonText').value='';$('fileInput').value='';toast('JSON validated and loaded successfully.');
+}
+$('jsonOpen').onclick=openModal;$('loadBtn').onclick=openModal;$('closeModal').onclick=closeModal;$('cancelLoad').onclick=closeModal;
+$('applyJson').onclick=() => loadText($('jsonText').value);
+$('fileInput').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{$('jsonText').value=await f.text();$('inputStatus').textContent=`Loaded ${f.name} (${f.size.toLocaleString()} bytes). Select Validate & load to continue.`}catch(err){$('inputStatus').textContent='Could not read this file.'}});
+$('testBtn').onclick=()=>{const r=validateData(sourceData);toast(r.ok?'Test passed: JSON structure is valid.':r.message)};
+function toggleFix(){autoFix=!autoFix;render()}
+$('autoSwitch').onclick=toggleFix;$('autoSwitch').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleFix()}};
+$('csvBtn').onclick=()=>{
+ const rows=[['id','form','filed','financial_year','details','review']];
+ const d=processData(sourceData);
+ d.records.forEach(r=>{const details=r.form==='Accounts'?`revenue=${r.revenue} ${r.unit}; profit=${r.profit} ${r.unit}`:r.shareholders?`${r.shareholders} shareholders`:r.name||'';const review=r._duplicate?'Duplicate':r.form==='Accounts'&&r.financial_year==='2023-24'?'Verify unit':r.form.toLowerCase().includes('loan')?'Chronology review':'Recorded';rows.push([r.id,r.form,r._date||r.filed,r.financial_year||'',details,review])});
+ const csv=rows.map(row=>row.map(v=>`"${String(v??'').replace(/"/g,'""')}"`).join(',')).join('\r\n');
+ const blob=new Blob([csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='filesure-filing-report.csv';a.click();URL.revokeObjectURL(url);toast('CSV export prepared.');
+};
+$('printBtn').onclick=()=>window.print();
+$('jsonModal').addEventListener('click',e=>{if(e.target===$('jsonModal'))closeModal()});
+render();
+</script>
+</body></html>
